@@ -20638,6 +20638,119 @@
   {
    "type": "Feature",
    "properties": {
+    "id": "masfahan",
+    "kind": "island",
+    "confidence": "approximate",
+    "placeholder": false,
+    "traced_from": "Konrad Miller, Charta Rogeriana: Weltkarte des Idrisi vom Jahr 1154 n. Ch. (Stuttgart, 1928), reconstruction of al-Idrisi's seventy sectional maps as one sheet, south up, Arabic names transliterated"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -15.68769,
+       25.04135
+      ],
+      [
+       -15.5955,
+       25.02612
+      ],
+      [
+       -15.52002,
+       24.98794
+      ],
+      [
+       -15.48234,
+       24.9459
+      ],
+      [
+       -15.4488,
+       24.8542
+      ],
+      [
+       -15.46562,
+       24.70147
+      ],
+      [
+       -15.53269,
+       24.5716
+      ],
+      [
+       -15.50746,
+       24.53342
+      ],
+      [
+       -15.50746,
+       24.48762
+      ],
+      [
+       -15.53269,
+       24.4341
+      ],
+      [
+       -15.53269,
+       24.40354
+      ],
+      [
+       -15.58709,
+       24.34627
+      ],
+      [
+       -15.62062,
+       24.33865
+      ],
+      [
+       -15.68769,
+       24.33865
+      ],
+      [
+       -15.74644,
+       24.35388
+      ],
+      [
+       -15.83438,
+       24.44944
+      ],
+      [
+       -15.8512,
+       24.50285
+      ],
+      [
+       -15.8512,
+       24.57921
+      ],
+      [
+       -15.78413,
+       24.7626
+      ],
+      [
+       -15.78413,
+       24.84658
+      ],
+      [
+       -15.80926,
+       24.89238
+      ],
+      [
+       -15.80926,
+       24.96113
+      ],
+      [
+       -15.76316,
+       25.0184
+      ],
+      [
+       -15.68769,
+       25.04135
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "id": "mayda",
     "kind": "island",
     "confidence": "approximate",

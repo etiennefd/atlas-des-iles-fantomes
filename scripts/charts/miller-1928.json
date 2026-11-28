@@ -1,0 +1,10 @@
+{
+  "name": "Konrad Miller, Charta Rogeriana: Weltkarte des Idrisi vom Jahr 1154 n. Ch. (Stuttgart, 1928), reconstruction of al-Idrisi's seventy sectional maps as one sheet, south up, Arabic names transliterated",
+  "holding": "Wikimedia Commons, 'Tabula Rogeriana 1929 copy by Konrad Miller.jpg', 12999 x 5958",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tabula_Rogeriana_1929_copy_by_Konrad_Miller.jpg",
+  "licence": "public domain (Miller died in 1933; the map is of 1928)",
+  "note": "Not a manuscript: Miller redrew the sectional maps from several manuscripts onto one sheet, so outlines are his as much as Idrisi's. Used for Masfahan because it is the only reachable map that names the island: off the West African coast it draws 'gezira masfahan min al halidat' (the island of Masfahan, of the Eternal Isles) at the head of the second climate, among others 'min al halidat' and 'gezira lagus min al halidat' (Lamghush). The manuscript sheet with Masfahan (second climate, first section) was not reachable: BnF Arabe 2221 is on Gallica, which refuses scripts, and Commons has only the first climate of it (a 19th-century facsimile, two unnamed islands 'of the Eternal Isles') and an incomplete run of Bodleian MS Greaves 42 that skips this section. Chosen by Etienne in November 2026.",
+  "graticule_note": "Miller adds a latitude scale in the margin: 28 to 35 N at y 1915 to 2863 near x 12900 (135.4 px per degree, north downward since the sheet is south up). Masfahan's centre, y 1467, reads 24.69 N. Its centre lies 52 px (about 42 km at that scale) west of the coast Miller draws there.",
+  "extraction_note": "--mode blue --bright (the pale paper inside the island's outline scores as yellow against the blue sea, and the white wave lines score neutral), threshold -30, smoothing 1.5, seeded inside: 48 x 92 px, stable from -25 to -35. The red lettering inside fills with the core. The trace is the pale core, inside the drawn line; the height is set to the outline's 95 px.",
+  "landmarks": []
+}

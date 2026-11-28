@@ -361,7 +361,7 @@ earth.
 
 ## Adding an island
 
-Done thirty-three times: `antillia`, `bermeja`, `nakanotorishima`, `frisland`,
+Done thirty-four times: `antillia`, `bermeja`, `nakanotorishima`, `frisland`,
 `kianida`, `hy-brasil`, `groclant`, `californie`, `coree`, `mayda`,
 `saint-brendan`, `buss`, `juan-de-lisboa`, `dos-romeiros`, `ile-des-demons`,
 `saint-mathieu`, `bacalao`, `los-jardines`, `zanara`, `elizabeth`, `thule`,
@@ -373,7 +373,9 @@ islets placed by the sheet's own Mercator graticule), `ile-de-sable` (no
 chart at all: the World Vector Shoreline's polygon, lifted unchanged),
 `pepys` (Moll's 1711 inset, two islands with the channel the colourist
 washed over cut back out), `thompson` (its discoverer's own chart, placed
-by its offset from Bouvet on it), and `terre-de-davis`,
+by its offset from Bouvet on it), `masfahan` (one of Idrisi's Eternal
+Isles, from Miller's 1928 reconstruction, the first from Arabic
+cartography), and `terre-de-davis`,
 `crocker-land` and `bradley-land` as open coasts. `bacalao`, `los-jardines` and `zanara` were done
 in October 2026 in a run Étienne asked to go "without my input": every source
 and placement choice in them is Claude's, and their notes say so.
@@ -761,6 +763,16 @@ python3 scripts/trace_outline.py thompson --chart norris-1825 \
     --mode dark --threshold 100 --join 14 --closing 3 \
     --blank-box "2000,660,2180,672;2101,672,2110,830" \
     --tolerance 1 --bbox 2000,670,2180,830 --height-km 2.28 --centre=3.847,-54.108
+
+# Masfahan — Idrisi 1154 as Konrad Miller reconstructed it in 1928, the only
+# reachable map naming it; a stock oval, pale inside a black line in a blue
+# sea, so the yellow score takes the core and the red lettering with it.
+# South-up, so turned 180; 78 km at Miller's latitude scale (135.4 px/deg)
+python3 scripts/trace_outline.py masfahan --chart miller-1928 \
+    --image ~/scratch/charts/masfahan/miller-1928.jpg \
+    --mode blue --bright --threshold=-30 --smooth 1.5 --closing 3 \
+    --seed 12765,1505 --tolerance 1 --bbox 12720,1400,12810,1535 \
+    --turn 180 --height-km 78 --centre=-15.65,24.69
 
 # Terre de Davis — an OPEN coast (trace_coast.py, not trace_outline.py):
 # Vaugondy's shore placed by his own graticule, the lettering and the
@@ -1300,14 +1312,14 @@ Two things went wrong during the move, both worth not repeating:
 
 ### The atlas
 
-- 44 islands with coordinates; 14 attested, 24 approximate, 6 conjectural
-- 33 outlines from depictions (three of them open coasts, one of four
+- 45 islands with coordinates; 14 attested, 25 approximate, 6 conjectural
+- 34 outlines from depictions (three of them open coasts, one of four
   islands, and `ile-de-sable` lifted from a digital coastline rather than
   traced), 7 shapes built from
   reports (`dougherty`, `emerald`, `nimrod`, `tuanaki`, `saxemberg`,
   `terre-de-sannikov` as an open coast, and
   `rupes-nigra` from Mercator's text — see *Islands nobody drew*), 3 reefs (`jacquet` among them), and `aurora` as three
-  blobs at attested positions; 30 chart records in `scripts/charts/`
+  blobs at attested positions; 31 chart records in `scripts/charts/`
 - `californie` and `coree` replace the basemap rather than drawing over it
 - **31 of 35 written in French** — all 28 blog posts imported verbatim,
   47,269 words, with the 36 map plates from the posts in `public/iles/`
@@ -1372,7 +1384,10 @@ Two things went wrong during the move, both worth not repeating:
   by Étienne's choice, placed off Patagonia by Moll's main map; no story),
   and `thompson` (George Norris's own chart from the Sprightly's log, 1825,
   printed in the Geographical Journal in 1928, 2.5 x 2.3 km at its scale,
-  46 km NE of Bouvet by its offset on that chart; no story). Bouvet was not
+  46 km NE of Bouvet by its offset on that chart; no story), and `masfahan`
+  (Idrisi 1154 in Miller's 1928 reconstruction, 41 x 78 km at its scale,
+  off the Western Sahara at Miller's 24.7 N, moved west to stay 20 km off
+  the real coast; no story). Bouvet was not
   on the globe at all, Natural Earth 50m having no polygon for it, so it is
   added from land-10m by `build_basemap.mjs` (see Traps)
 - **Île des Démons is placed by its story, not its charts.** The charts put it
@@ -1430,7 +1445,7 @@ Two things went wrong during the move, both worth not repeating:
    `saint-mathieu`, `bacalao`, `los-jardines`, `zanara`, `elizabeth`, `thule`,
    `ile-aux-vaches`, `terre-de-davis`, `crocker-land`, `bradley-land`,
    `maria-de-lajara`, `phelipeaux-et-pontchartrain`, `satanazes`, `royllo`,
-   `iles-de-la-compagnie-royale`, `ile-de-sable`, `pepys`, `thompson`. The rest are built from their reports or drawn as
+   `iles-de-la-compagnie-royale`, `ile-de-sable`, `pepys`, `thompson`, `masfahan`. The rest are built from their reports or drawn as
    reefs (November 2026), so no default blob is left; a new island starts as
    one. An island nobody agreed on the shape of should still look vague in
    its coastline, which a described shape invents and says so.
@@ -1485,7 +1500,12 @@ Two things went wrong during the move, both worth not repeating:
    **not sure** — Candyn, Récif Schjetman, Sarah Ann, Podesta and Yosemite
    Rock, Petermannland, Victoria (Pacific); **maybe**, for the story they
    would carry — Taprobane, and Wak-Wak (from the *Thousand and One
-   Nights*), which was looked at in November 2026 and **skipped**: on
+   Nights*), which was looked at in November 2026 and **skipped** in favour
+   of ~~Masfahan~~ (done November 2026: one of Idrisi's Eternal Isles, drawn
+   and named on his map, with Dhu'l-Qarnayn's red statue warning there is
+   no way beyond; its neighbour Lamghush, also drawn, and the Island of
+   Sheep of the Lisbon *Mugharrirun*, only in his text, are candidates).
+   Waq-Waq was skipped because on
    Idrisi's maps Waqwaq is chiefly *land*, the far end of the southern
    continent he stretches east from Africa past Sofala (the round world map,
    MS Pococke 375, names no Waqwaq island at all); three islands labelled

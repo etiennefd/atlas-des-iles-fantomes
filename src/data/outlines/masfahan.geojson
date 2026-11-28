@@ -1,0 +1,122 @@
+{
+ "type": "Feature",
+ "properties": {
+  "id": "masfahan",
+  "traced_from": "Konrad Miller, Charta Rogeriana: Weltkarte des Idrisi vom Jahr 1154 n. Ch. (Stuttgart, 1928), reconstruction of al-Idrisi's seventy sectional maps as one sheet, south up, Arabic names transliterated",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tabula_Rogeriana_1929_copy_by_Konrad_Miller.jpg",
+  "georeference": null,
+  "scale_source": "height set by hand; chart not yet georeferenced",
+  "centre": [
+   -15.65,
+   24.69
+  ],
+  "turned_deg": 180.0,
+  "size_km": [
+   41,
+   78
+  ]
+ },
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     -15.6881,
+     25.0452
+    ],
+    [
+     -15.5949,
+     25.0298
+    ],
+    [
+     -15.5186,
+     24.9912
+    ],
+    [
+     -15.4805,
+     24.9487
+    ],
+    [
+     -15.4466,
+     24.856
+    ],
+    [
+     -15.4636,
+     24.7016
+    ],
+    [
+     -15.5314,
+     24.5703
+    ],
+    [
+     -15.5059,
+     24.5317
+    ],
+    [
+     -15.5059,
+     24.4854
+    ],
+    [
+     -15.5314,
+     24.4313
+    ],
+    [
+     -15.5314,
+     24.4004
+    ],
+    [
+     -15.5864,
+     24.3425
+    ],
+    [
+     -15.6203,
+     24.3348
+    ],
+    [
+     -15.6881,
+     24.3348
+    ],
+    [
+     -15.7475,
+     24.3502
+    ],
+    [
+     -15.8364,
+     24.4468
+    ],
+    [
+     -15.8534,
+     24.5008
+    ],
+    [
+     -15.8534,
+     24.578
+    ],
+    [
+     -15.7856,
+     24.7634
+    ],
+    [
+     -15.7856,
+     24.8483
+    ],
+    [
+     -15.811,
+     24.8946
+    ],
+    [
+     -15.811,
+     24.9641
+    ],
+    [
+     -15.7644,
+     25.022
+    ],
+    [
+     -15.6881,
+     25.0452
+    ]
+   ]
+  ]
+ }
+}

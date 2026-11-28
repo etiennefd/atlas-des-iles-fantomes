@@ -1,0 +1,38 @@
+name_fr: "L'île de Masfahan"
+name_en: "Masfahan"
+kind: island
+ocean: atlantique-nord
+coords: [-15.65, 24.69]
+span: [1154, 1154]
+coords_confidence: approximate
+coords_note: >-
+  Where al-Idrisi's map of 1154 draws it, as Konrad Miller's reconstruction
+  of 1928 reads it: at the head of the second climate, off the coast of the
+  far west of Africa, at 24.69 N on Miller's latitude margin, its centre
+  about 42 km off the coast he draws and its near shore about 20 km off.
+  Laid off from the real coast at that latitude (14.93 W), the centre's
+  42 km put the island's south end on land, since the real coast runs
+  south-west there and Miller's runs north-south; so the gap is kept
+  instead, 20 km to the nearest real shore: 15.65 W, open sea off the
+  Western Sahara, about 330 km south of the real Canaries. Chosen by Étienne over a place
+  beside the Canaries, from which the Eternal Isles ultimately descend.
+  Idrisi has no latitudes, and his climates are bands, so the position is
+  Miller's reading of where the island sits in its climate. `span` is the
+  map's own year: the island appears in Idrisi's Nuzhat al-mushtaq,
+  completed for Roger II of Sicily in 1154, and in no later chart found.
+outline_note: >-
+  Traced from Miller's 1928 reconstruction of Idrisi's sectional maps
+  (Charta Rogeriana), the only reachable map that names the island: "gezira
+  masfahan min al halidat", the island of Masfahan, of the Eternal Isles,
+  Ptolemy's Fortunate Isles. Chosen by Étienne; the manuscript sheet that
+  draws it (second climate, first section) was not reachable. The shape is
+  the stock oval Idrisi's maps give every island, in Miller's redrawing, so
+  it carries no claim beyond "an island here". Turned north-up from the
+  south-up sheet, and sized at the sheet's scale, 41 x 78 km (Étienne's
+  choice; the drawing is a symbol). Idrisi, after the Book of Marvels: at
+  the island's centre is a round mountain with a red statue on top, set
+  there by Dhu'l-Qarnayn to show sailors that beyond it there is no way
+  through and no landing; each of the Eternal Isles has a mound 100 cubits
+  high with a bronze statue pointing back the way one came. Its neighbour
+  Lamghush, drawn on the same sheet off Morocco, is not added. LIBERTIES:
+  the size, and the move that keeps it off the real coast (see coords_note).
