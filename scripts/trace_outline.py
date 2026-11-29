@@ -904,6 +904,16 @@ def manual(a, chart):
     ys, xs = np.nonzero(main)
     cx, cy = (xs.min() + xs.max()) / 2, (ys.min() + ys.max()) / 2
     kmpx = a.height_km / (ys.max() - ys.min())   # already in upsampled px
+    # --shear undoes a projection whose parallels are level and whose
+    # meridians lean (Delisle's 1703 sheet, 21 degrees at Isla Grande): east
+    # is measured from the meridian through the point, not from page-up. The
+    # height is untouched, so size_km stays a latitude span; the centre is
+    # moved to the middle of the sheared extent.
+    sh = a.shear or 0.0
+    sx_off = 0.0
+    if sh:
+        xs_s = (xs - cx) - sh * (ys - cy)
+        sx_off = (xs_s.min() + xs_s.max()) / 2
     # --turn here is usually not a liberty but a reading: Fletcher draws
     # Elizabeth Island south-up, so it is turned 180 to stand north-up. It
     # rotates the drawing clockwise about its own centre, before placing.
@@ -913,7 +923,7 @@ def manual(a, chart):
     for ring in rings:
         pts = []
         for r, c in ring:
-            x, y = c - cx, -(r - cy)
+            x, y = c - cx - sh * (r - cy) - sx_off, -(r - cy)
             x, y = x * ct + y * st, -x * st + y * ct
             dlat = y * kmpx / 111.0
             dlon = x * kmpx / (111.32 * math.cos(math.radians(lat)))
@@ -943,6 +953,7 @@ def manual(a, chart):
                            "scale_source": "height set by hand; chart not yet georeferenced",
                            "centre": [lon, lat],
                            "turned_deg": a.turn or None,
+                           "sheared_by": sh or None,
                            # size_km is a control that build_geojson rescales to by
                            # latitude span; after any turn but a half turn the drawn
                            # height is not that span (the Groclant trap), so it is
@@ -1072,6 +1083,12 @@ def main():
                          "clockwise. A liberty — record why in coords_note.")
     ap.add_argument("--scale", type=float, default=1.0,
                     help="resize the island about its own centre. Also a liberty.")
+    ap.add_argument("--shear", type=float, default=0.0,
+                    help="the sheet's meridian slope at the island, dx/dy in "
+                         "source px (x right, y down), where its parallels are "
+                         "level and its meridians lean: undone before placing, "
+                         "so the drawing's north is the meridian's. A reading of "
+                         "the projection, not a liberty. Hand-scaled path only.")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     if a.blank:

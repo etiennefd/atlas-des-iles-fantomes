@@ -1,0 +1,48 @@
+name_fr: "L'île Grande"
+name_en: "Isla Grande"
+kind: island
+ocean: atlantique-sud
+coords: [-35.72, -45.11]
+span: [1675, 1820]
+coords_confidence: approximate
+coords_note: >-
+  Where Cook's Chart of the Southern Hemisphere (1777) draws it, due north
+  of South Georgia: 45.1 S, 35.7 W, read off the chart's own graticule (a
+  polar stereographic, fitted on its parallels at 20 to 60 degrees from the
+  pole, its meridians every 10 degrees). That is the position that was
+  believed and searched: Lapérouse made a forty-day detour from Santa
+  Catarina to look for it in November-December 1785, and Colnett, sent by
+  the Admiralty with the island as his first objective, "ran directly over
+  the situations in which the Isle of Grand is placed in all the charts,
+  without discovering any appearance of land" in April 1793. Chosen by
+  Étienne over Delisle's position (45 S, 33 W by the 1703 sheet's
+  graticule, about 38 W against the coast it draws, which sits some 5
+  degrees east of the real one) and Dalrymple's (45 S, 48 W, 1768/69).
+  Open ocean. The latitude is La Roché's own: after the land now taken to
+  be South Georgia, in 1675, he steered north and found at 45 S "a very
+  great and pleasant island", with water, wood and fish and no people, and
+  stayed six days. The only account is Francisco de Seixas y Lovera's
+  (1690). Delisle and his copyists drew it north-east of La Roché's land;
+  when Cook moved that land east to South Georgia, Isla Grande was left due
+  north of it, which may be why nobody found it there. Gough Island and two
+  Patagonian headlands (Burney, Gould) have been proposed for what La Roché
+  saw. `span` runs from 1675 to 1820, a round end for the charts that still
+  carry it (Dessiou's of 1808 in three positions, Poirson's of c. 1810-20 in
+  two); the end has no single event behind it, as for Groclant.
+outline_note: >-
+  Traced from Guillaume Delisle's Carte du Paraguay, du Chili, du Detroit
+  de Magellan (1703; the Amsterdam issue in the BnF), the first map to draw
+  it: "Grande Isle découverte par le Sieur de la Roche en 1675, sous la
+  hauteur de 45 degrez", an engraved island in a ring of hatched sea, with
+  La Roché's route dotted past it. Chosen by Étienne over Dalrymple's
+  1768/69 outline (22 x 30 px) and Cook's 1777 speck (20 x 15 px), so the
+  shape and the position come from different charts. The trace is the
+  pale interior inside the engraved coast, flooded from four points since
+  the 45 S parallel and the 345 meridian both cross it; sized to the drawn
+  outline's height, 84 px at the sheet's 142.5 px to the degree: 65 km
+  north-south, 75 km east-west. Delisle's parallels are level but his
+  meridians lean, 21 degrees off page-up at the island, so the drawing is
+  read north along the meridian rather than page-up (--shear), which stands
+  the island more upright than it looks on the sheet. That is a reading of
+  the projection, not a liberty. No liberties: no smoothing, turn, scaling
+  or move.

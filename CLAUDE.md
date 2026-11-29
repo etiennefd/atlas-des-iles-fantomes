@@ -361,7 +361,7 @@ earth.
 
 ## Adding an island
 
-Done thirty-four times: `antillia`, `bermeja`, `nakanotorishima`, `frisland`,
+Done thirty-five times: `antillia`, `bermeja`, `nakanotorishima`, `frisland`,
 `kianida`, `hy-brasil`, `groclant`, `californie`, `coree`, `mayda`,
 `saint-brendan`, `buss`, `juan-de-lisboa`, `dos-romeiros`, `ile-des-demons`,
 `saint-mathieu`, `bacalao`, `los-jardines`, `zanara`, `elizabeth`, `thule`,
@@ -375,7 +375,8 @@ chart at all: the World Vector Shoreline's polygon, lifted unchanged),
 washed over cut back out), `thompson` (its discoverer's own chart, placed
 by its offset from Bouvet on it), `masfahan` (one of Idrisi's Eternal
 Isles, from Miller's 1928 reconstruction, the first from Arabic
-cartography), and `terre-de-davis`,
+cartography), `isla-grande` (Delisle 1703, read north along his leaning
+meridian, at Cook's 1777 position), and `terre-de-davis`,
 `crocker-land` and `bradley-land` as open coasts. `bacalao`, `los-jardines` and `zanara` were done
 in October 2026 in a run Étienne asked to go "without my input": every source
 and placement choice in them is Claude's, and their notes say so.
@@ -498,6 +499,14 @@ all general:
 - `--cut "x,y x,y ..."` draws water by hand, 7 px wide, where the engraving
   crowds a channel shut (a coast line's end and a tree symbol, at Pepys'
   north-east outlet). A liberty, like `--seal`.
+- `--shear M` undoes a projection whose parallels are level and whose
+  meridians lean: M is the meridian's dx/dy at the island in source px,
+  measured off the sheet (-0.385 on Delisle 1703 at Isla Grande, 21
+  degrees). East is then counted from the meridian through each point
+  rather than from page-up. The height is untouched, so `size_km` stays a
+  latitude span. A reading, not a liberty, like `--turn 180`; recorded as
+  `sheared_by`. Check a sheet's meridians before trusting page-up as
+  north: a level parallel does not mean an upright meridian.
 
 ### The steps
 
@@ -773,6 +782,18 @@ python3 scripts/trace_outline.py masfahan --chart miller-1928 \
     --mode blue --bright --threshold=-30 --smooth 1.5 --closing 3 \
     --seed 12765,1505 --tolerance 1 --bbox 12720,1400,12810,1535 \
     --turn 180 --height-km 78 --centre=-15.65,24.69
+
+# Isla Grande — Delisle 1703, an engraved island in hatched sea, the 45 S
+# parallel and the 345 meridian both crossing it: an ink flood from one seed
+# in each piece. His meridians lean 21 degrees there, his parallels are
+# level, so --shear. Height is the drawn outline's 84 px at 142.5 px/deg;
+# the position is Cook's 1777, read off his polar stereographic
+python3 scripts/trace_outline.py isla-grande --chart delisle-1703 \
+    --image ~/scratch/charts/isla/delisle-1703.jpg \
+    --mode ink --threshold 130 --closing 3 \
+    --seed "6650,3958;6690,3920;6722,3905;6645,3940" \
+    --tolerance 1 --bbox 6540,3800,6880,4080 --shear=-0.385 \
+    --height-km 65.4 --centre=-35.72,-45.11
 
 # Terre de Davis — an OPEN coast (trace_coast.py, not trace_outline.py):
 # Vaugondy's shore placed by his own graticule, the lettering and the
@@ -1312,14 +1333,14 @@ Two things went wrong during the move, both worth not repeating:
 
 ### The atlas
 
-- 45 islands with coordinates; 14 attested, 25 approximate, 6 conjectural
-- 34 outlines from depictions (three of them open coasts, one of four
+- 46 islands with coordinates; 14 attested, 26 approximate, 6 conjectural
+- 35 outlines from depictions (three of them open coasts, one of four
   islands, and `ile-de-sable` lifted from a digital coastline rather than
   traced), 7 shapes built from
   reports (`dougherty`, `emerald`, `nimrod`, `tuanaki`, `saxemberg`,
   `terre-de-sannikov` as an open coast, and
   `rupes-nigra` from Mercator's text — see *Islands nobody drew*), 3 reefs (`jacquet` among them), and `aurora` as three
-  blobs at attested positions; 31 chart records in `scripts/charts/`
+  blobs at attested positions; 32 chart records in `scripts/charts/`
 - `californie` and `coree` replace the basemap rather than drawing over it
 - **31 of 35 written in French** — all 28 blog posts imported verbatim,
   47,269 words, with the 36 map plates from the posts in `public/iles/`
@@ -1387,7 +1408,10 @@ Two things went wrong during the move, both worth not repeating:
   46 km NE of Bouvet by its offset on that chart; no story), and `masfahan`
   (Idrisi 1154 in Miller's 1928 reconstruction, 41 x 78 km at its scale,
   off the Western Sahara at Miller's 24.7 N, moved west to stay 20 km off
-  the real coast; no story). Bouvet was not
+  the real coast; no story), and `isla-grande` (La Roché's "very great and
+  pleasant island" of 1675, from Delisle 1703, the first map of it, 75 x
+  65 km at his scale, at Cook's 1777 position due north of South Georgia
+  where Lapérouse and Colnett searched; no story). Bouvet was not
   on the globe at all, Natural Earth 50m having no polygon for it, so it is
   added from land-10m by `build_basemap.mjs` (see Traps)
 - **Île des Démons is placed by its story, not its charts.** The charts put it
@@ -1438,14 +1462,14 @@ Two things went wrong during the move, both worth not repeating:
    checked November 2026 on six posts), so a one-off re-import would need
    only a new fetch that takes the post body out of
    `/archive/cartographier/{slug}/` — title and date come from the page too.
-2. **Trace real outlines** — see *Adding an island*. Thirty-one done:
+2. **Trace real outlines** — see *Adding an island*. Thirty-five done:
    `antillia`, `bermeja`, `nakanotorishima`, `frisland`, `kianida`,
    `hy-brasil`, `groclant`, `californie`, `coree`, `mayda`, `saint-brendan`,
    `buss`, `juan-de-lisboa`, `dos-romeiros`, `ile-des-demons`,
    `saint-mathieu`, `bacalao`, `los-jardines`, `zanara`, `elizabeth`, `thule`,
    `ile-aux-vaches`, `terre-de-davis`, `crocker-land`, `bradley-land`,
    `maria-de-lajara`, `phelipeaux-et-pontchartrain`, `satanazes`, `royllo`,
-   `iles-de-la-compagnie-royale`, `ile-de-sable`, `pepys`, `thompson`, `masfahan`. The rest are built from their reports or drawn as
+   `iles-de-la-compagnie-royale`, `ile-de-sable`, `pepys`, `thompson`, `masfahan`, `isla-grande`. The rest are built from their reports or drawn as
    reefs (November 2026), so no default blob is left; a new island starts as
    one. An island nobody agreed on the shape of should still look vague in
    its coastline, which a described shape invents and says so.
@@ -1495,7 +1519,8 @@ Two things went wrong during the move, both worth not repeating:
    ~~Thompson~~ (done November 2026, from Norris's own 1825 chart, 2.5 km,
    46 km NE of Bouvet), ~~Sannikov Land~~ (done November 2026, an open
    coast built from Toll's 1886 sighting, 200 km north of Kotelny),
-   Isla Grande (La Roché, 1675); **probably** —
+   ~~Isla Grande~~ (done November 2026, from Delisle 1703 at Cook's
+   position, both by Étienne's choice); **probably** —
    Middle Island (Powell 1822), Colunas, Willoughby's Land and Matsyn;
    **not sure** — Candyn, Récif Schjetman, Sarah Ann, Podesta and Yosemite
    Rock, Petermannland, Victoria (Pacific); **maybe**, for the story they
