@@ -434,7 +434,7 @@ He rummages through the pile of stuff on his desk. After some time, he finds his
 
 *Oh, fuck me. I really haven’t made a backup in almost a year?*
 
-A quick calculation: about thirty years have elapsed in the Zeno World since the last backup, twenty of which correspond to the accelerated period during the spring break. Thirty years out of 11,000 people’s lives—erased. He feels a pang of guilt. But the only other choices are to let them live in this hell until the end of times, or suspend them indefinitely. That wouldn’t be moral, either.
+A quick calculation: about thirty years have elapsed in the Zeno World since the last backup, twenty of which correspond to the accelerated period during the spring break. Thirty years out of 21,000 people’s lives—erased. He feels a pang of guilt. But the only other choices are to let them live in this hell until the end of times, or suspend them indefinitely. That wouldn’t be moral, either.
 
 Nicholas saves the current state of the Zeno World, just in case. Then he launches the backup recovery utility.
 
