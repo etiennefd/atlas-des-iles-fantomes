@@ -48,7 +48,7 @@ Davíð answers with a smile. “No worries,” he says. “I’m not here to as
 
 They’re sitting on a rocky outcrop, near the cliffs at the western end of Jón’s tropical fruit farm. The sun is low over the sea. They’re enjoying the last bits of light and heat before the cold Fixlandic night sets in.
 
-This is a surprise visit. Fifteen minutes ago, Jón was tending to the pitahaya cacti—silly, palm-shaped succulents with snaky leaves and bright pink fruit, the kind of crop that should definitely *not* grow in Fixland’s subpolar oceanic climate—when he heard the characteristic sound of Davíð’s vintage car on the farm lane. Davíð is a childhood friend of Jón’s, but they barely see each other now that Davíð is a VIP as an elected member of the Althing. Davíð pretended to have done the two-hour trip from Ocibar just to see his old friend, but of course that couldn’t be the whole truth, so Jón told him to cut the bullshit.
+This is a surprise visit. Fifteen minutes ago, Jón was tending to the pitahaya cacti—silly, palm-shaped succulents with snaky leaves and bright pink fruit, the kind of crop that should definitely *not* grow in Fixland’s subpolar oceanic climate—when he heard the characteristic sound of Davíð’s vintage car on the farm lane. Davíð is a childhood friend of Jón’s, but they barely see each other now that Davíð is a VIP as an elected member of the Althing. Davíð pretended to have done the two-and-a-half-hour trip from Ocibar just to see his old friend, but of course that couldn’t be the whole truth, so Jón told him to cut the bullshit.
 
 Cut the bullshit he did, and now they’re talking about the latest physics research: teleportation. Which happens to be what Jón’s wife is trying to invent.
 
