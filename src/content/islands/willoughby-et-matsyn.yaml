@@ -1,0 +1,53 @@
+name_fr: "La terre de Willoughby et l'île Matsyn"
+name_en: "Willoughby's Land and Matsyn Island"
+kind: island
+ocean: arctique
+coords: [40.214, 75.004]
+span: [1553, 1747]
+coords_confidence: approximate
+coords_note: >-
+  Between the real coasts Mercator drew round it in 1595, at the latitude of
+  Sir Hugh Willoughby's log. On 14 August 1553, two weeks after losing
+  Richard Chancellor's ship in a storm, Willoughby "descried land", could not
+  reach it for shoals and ice, and wrote that it "lyeth from Seynam East and
+  by North, 160 leagues, being in latitude 72 degrees" (Hakluyt). Longitude:
+  the sheet stretches this sea, but North Cape, Vardø, Kildin, Kanin Nos and
+  Kolguev fall on one line, which puts the middle of the pair, at the sheet's
+  scale, at 39.9 E. Latitude: read off the sheet's own parallels the
+  southernmost shore is at 72.8 N, but the same five coasts stand 1.2 to 2.1
+  degrees too far north there, which would bring it to about 71.3; 72.0, the
+  log's figure, lies between the two and was chosen. The log checks it
+  independently: 160 leagues east by north from Seynam, which Willoughby puts
+  at 70 N and is taken here for Senja, ends at 71.6 N 41.3 E, and the
+  island's south tip is at 72.0 N 41.4 E. The two islands keep the
+  arrangement Mercator gives them and were moved and shrunk together about
+  that south tip; `coords` is the centre afterwards. What Willoughby really
+  saw is usually said to be the south island of Novaya Zemlya. Asher (1860)
+  took both islands for Novaya Zemlya charted a second time too far west, for
+  want of longitudes, and Matsyn's name for a corruption of the Russian for
+  Matthew's. From 1612 the Muscovy Company held that Willoughby's Land was
+  Spitsbergen, to claim its whaling against the Dutch. Willoughby and his
+  crew died that winter on the Lapland coast; the log was found with them.
+  The span runs from the sighting to Emanuel Bowen's map of the North Pole
+  (1747), the latest seen to name it; Barentsz had already left it off in
+  1598.
+outline_note: >-
+  Traced from Gerard Mercator's Septentrionalium Terrarum descriptio, 1595,
+  the first separate printed map of the Arctic, which names them "S. Hugo
+  Willoughbes land" and "Macsin of ilands". One entry because they are one
+  mistake and Étienne's list had them together. Étienne chose Mercator, the
+  influential depiction, in December 2026 over Plancius' inset of 1594, the
+  earliest found to name them, and Blaeu's of the 1640s, by when Willoughby's
+  Land had shrunk to about 85 km. Plancius is worth remembering for the
+  story: he draws Willoughby's coast as a dotted line except at the south
+  tip, near 72 N, the one stretch anybody had seen. Mercator closes it all in
+  a solid coast. Willoughby's Land is 550 km long and 220 across, Matsyn 220
+  by 155: 0.83 of the sheet's own scale, 44.2 px to the degree, which gives
+  660 by 270 and 265 by 190. Mercator draws the real coasts round this sea
+  too far apart (Vardø to Kolguev 865 km, really 708; median ratio 0.83 over
+  five capes), and Étienne found the full size too big. The names lettered on
+  both islands are filled as land; a small hatched bay on Willoughby's south
+  shore, which the paper colour had filled, is cut back to the drawn shore.
+  The unnamed islets round them are left out. The liberties are the move, 0.8
+  degrees south and 0.6 west of the sheet's own reading, and the shrinking;
+  nothing is turned.

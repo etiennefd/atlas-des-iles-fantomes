@@ -1,0 +1,18 @@
+{
+  "name": "Gerard Mercator, Septentrionalium Terrarum descriptio, 1595",
+  "holding": "first edition; Barry Lawrence Ruderman Map Collection, Stanford University Libraries",
+  "source_url": "https://purl.stanford.edu/ct617yd0804",
+  "licence": "the map (1595) is public domain; Stanford licenses its scan CC BY-NC-SA 3.0",
+  "note": "The first separate printed map of the Arctic, published the year after Mercator's death, and the influential depiction of both islands: S. Hugo Willoughbes land about 260 px long, Macsin of ilands about 105 px, on Stanford's 3332 x 3068 scan. Étienne chose it (December 2026) over the inset on Plancius' map of Europe, 1594 (Doetecum's engraving, Ruderman 73535, on Commons at 13271 x 9558), the earliest found to name them, which draws Willoughby's coast dotted except at its south tip; and over Blaeu's Regiones sub Polo Arctico of the 1640s, where Willoughby's Land has shrunk to about 85 km. Plancius' 1594 world map draws an unnamed long island in the same place.",
+  "extraction_note": "Both islands are bare tan paper in a stippled grey sea, so the negated blue score (--mode blue --bright) takes them; the extent of Willoughby's Land is stable from -41 to -60 at every smoothing tried. The names written on the islands fill as holes. Start the crop above y 1970: a first one began at 2040 and cut the north shore off flat. A small hatched bay on the south shore filled as land and is cut back with --cut.",
+  "polar": {
+    "law": "equidistant",
+    "pole_px": [
+      1660.1,
+      1560.8
+    ],
+    "k": 44.2,
+    "lon0": -6.6
+  },
+  "polar_note": "Read off the sheet, not fitted to towns: the pole is on it, the Arctic Circle is an exact circle about it, and the parallels of 80, 70 and 60 N stand 441.5, 884 and 1326 px out, so the projection is equidistant at 44.2 px per degree. lon0 is the mean over six northern places. Longitude is stretched locally: North Cape, Vardø, Kildin, Kanin Nos and Kolguev fall on a line of slope 0.76 (residuals under 0.7 degree), so an island here is best placed by interpolating between them. The same coasts stand 1.2 to 2.1 degrees too far north."
+}

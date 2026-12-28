@@ -361,7 +361,7 @@ earth.
 
 ## Adding an island
 
-Done thirty-five times: `antillia`, `bermeja`, `nakanotorishima`, `frisland`,
+Done thirty-six times: `antillia`, `bermeja`, `nakanotorishima`, `frisland`,
 `kianida`, `hy-brasil`, `groclant`, `californie`, `coree`, `mayda`,
 `saint-brendan`, `buss`, `juan-de-lisboa`, `dos-romeiros`, `ile-des-demons`,
 `saint-mathieu`, `bacalao`, `los-jardines`, `zanara`, `elizabeth`, `thule`,
@@ -376,7 +376,8 @@ washed over cut back out), `thompson` (its discoverer's own chart, placed
 by its offset from Bouvet on it), `masfahan` (one of Idrisi's Eternal
 Isles, from Miller's 1928 reconstruction, the first from Arabic
 cartography), `isla-grande` (Delisle 1703, read north along his leaning
-meridian, at Cook's 1777 position), and `terre-de-davis`,
+meridian, at Cook's 1777 position), `willoughby-et-matsyn` (Mercator 1595, two islands
+in one entry, placed between its real capes), and `terre-de-davis`,
 `crocker-land` and `bradley-land` as open coasts. `bacalao`, `los-jardines` and `zanara` were done
 in October 2026 in a run Étienne asked to go "without my input": every source
 and placement choice in them is Claude's, and their notes say so.
@@ -794,6 +795,23 @@ python3 scripts/trace_outline.py isla-grande --chart delisle-1703 \
     --seed "6650,3958;6690,3920;6722,3905;6645,3940" \
     --tolerance 1 --bbox 6540,3800,6880,4080 --shear=-0.385 \
     --height-km 65.4 --centre=-35.72,-45.11
+
+# Willoughby et Matsyn — Mercator 1595, whose pole and parallels are on the
+# sheet, so the polar block is read off them. Each island traced alone, then
+# the two merged by hand and moved as one rigid group (reposition's aeqd
+# plane): longitude interpolated between the real capes round them, latitude
+# set so the south shore is at the log's 72 N, then scaled x0.83 about the
+# south tip, by the sheet's error between real capes. Check a new crop clears the
+# shore: the first started inside the island and cut its north coast flat
+python3 scripts/trace_outline.py tmp-willoughby --chart mercator-1595 \
+    --image ~/scratch/charts/willoughby/mercator-1595-stanford.jpg \
+    --mode blue --bright --threshold=-45 --smooth 1 --closing 3 \
+    --cut "2143,2075 2151,2071 2159,2071 2173,2075" \
+    --tolerance 1 --bbox 1940,1965,2260,2110
+python3 scripts/trace_outline.py tmp-matsyn --chart mercator-1595 \
+    --image ~/scratch/charts/willoughby/mercator-1595-stanford.jpg \
+    --mode blue --bright --threshold=-45 --smooth 1 --closing 3 \
+    --tolerance 1 --bbox 2030,1830,2145,1980
 
 # Terre de Davis — an OPEN coast (trace_coast.py, not trace_outline.py):
 # Vaugondy's shore placed by his own graticule, the lettering and the
@@ -1333,14 +1351,14 @@ Two things went wrong during the move, both worth not repeating:
 
 ### The atlas
 
-- 46 islands with coordinates; 14 attested, 26 approximate, 6 conjectural
-- 35 outlines from depictions (three of them open coasts, one of four
+- 47 islands with coordinates; 14 attested, 27 approximate, 6 conjectural
+- 36 outlines from depictions (three of them open coasts, one of four
   islands, and `ile-de-sable` lifted from a digital coastline rather than
   traced), 7 shapes built from
   reports (`dougherty`, `emerald`, `nimrod`, `tuanaki`, `saxemberg`,
   `terre-de-sannikov` as an open coast, and
   `rupes-nigra` from Mercator's text — see *Islands nobody drew*), 3 reefs (`jacquet` among them), and `aurora` as three
-  blobs at attested positions; 32 chart records in `scripts/charts/`
+  blobs at attested positions; 33 chart records in `scripts/charts/`
 - `californie` and `coree` replace the basemap rather than drawing over it
 - **31 of 35 written in French** — all 28 blog posts imported verbatim,
   47,269 words, with the 36 map plates from the posts in `public/iles/`
@@ -1408,10 +1426,15 @@ Two things went wrong during the move, both worth not repeating:
   46 km NE of Bouvet by its offset on that chart; no story), and `masfahan`
   (Idrisi 1154 in Miller's 1928 reconstruction, 41 x 78 km at its scale,
   off the Western Sahara at Miller's 24.7 N, moved west to stay 20 km off
-  the real coast; no story), and `isla-grande` (La Roché's "very great and
+  the real coast; no story), `isla-grande` (La Roché's "very great and
   pleasant island" of 1675, from Delisle 1703, the first map of it, 75 x
   65 km at his scale, at Cook's 1777 position due north of South Georgia
-  where Lapérouse and Colnett searched; no story). Bouvet was not
+  where Lapérouse and Colnett searched; no story), and
+  `willoughby-et-matsyn` (Mercator 1595, two islands in one entry, 550 and
+  220 km long at 0.83 of the sheet's scale, which spaces the real capes that
+  much too far apart, in the Barents Sea between its real capes; the south tip
+  comes within 45 km of where Willoughby's own bearing and distance end; no
+  story). Bouvet was not
   on the globe at all, Natural Earth 50m having no polygon for it, so it is
   added from land-10m by `build_basemap.mjs` (see Traps)
 - **Île des Démons is placed by its story, not its charts.** The charts put it
@@ -1462,14 +1485,14 @@ Two things went wrong during the move, both worth not repeating:
    checked November 2026 on six posts), so a one-off re-import would need
    only a new fetch that takes the post body out of
    `/archive/cartographier/{slug}/` — title and date come from the page too.
-2. **Trace real outlines** — see *Adding an island*. Thirty-five done:
+2. **Trace real outlines** — see *Adding an island*. Thirty-six done:
    `antillia`, `bermeja`, `nakanotorishima`, `frisland`, `kianida`,
    `hy-brasil`, `groclant`, `californie`, `coree`, `mayda`, `saint-brendan`,
    `buss`, `juan-de-lisboa`, `dos-romeiros`, `ile-des-demons`,
    `saint-mathieu`, `bacalao`, `los-jardines`, `zanara`, `elizabeth`, `thule`,
    `ile-aux-vaches`, `terre-de-davis`, `crocker-land`, `bradley-land`,
    `maria-de-lajara`, `phelipeaux-et-pontchartrain`, `satanazes`, `royllo`,
-   `iles-de-la-compagnie-royale`, `ile-de-sable`, `pepys`, `thompson`, `masfahan`, `isla-grande`. The rest are built from their reports or drawn as
+   `iles-de-la-compagnie-royale`, `ile-de-sable`, `pepys`, `thompson`, `masfahan`, `isla-grande`, `willoughby-et-matsyn`. The rest are built from their reports or drawn as
    reefs (November 2026), so no default blob is left; a new island starts as
    one. An island nobody agreed on the shape of should still look vague in
    its coastline, which a described shape invents and says so.
@@ -1521,7 +1544,8 @@ Two things went wrong during the move, both worth not repeating:
    coast built from Toll's 1886 sighting, 200 km north of Kotelny),
    ~~Isla Grande~~ (done November 2026, from Delisle 1703 at Cook's
    position, both by Étienne's choice); **probably** —
-   Middle Island (Powell 1822), Colunas, Willoughby's Land and Matsyn;
+   Middle Island (Powell 1822), Colunas, ~~Willoughby's Land and Matsyn~~ (done
+   December 2026, one entry, from Mercator 1595);
    **not sure** — Candyn, Récif Schjetman, Sarah Ann, Podesta and Yosemite
    Rock, Petermannland, Victoria (Pacific); **maybe**, for the story they
    would carry — Taprobane, and Wak-Wak (from the *Thousand and One
