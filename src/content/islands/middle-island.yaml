@@ -1,0 +1,23 @@
+name_fr: "Middle Island"
+name_en: "Middle Island"
+kind: island
+ocean: antarctique
+coords: [-59.236, -62.903]
+# When it left the charts has not been found.
+span: [1822, null]
+coords_confidence: approximate
+coords_note: >-
+  In the Bransfield Strait, about 70 km east of Deception Island, where
+  George Powell's chart of 1822 draws it. The chart is georeferenced on
+  eleven real places of the South Shetlands round it (RMS 6 km, 0.068 km/px,
+  the chart turned 3.9 degrees); leaving out any one of them moves the island
+  by less than 3 km. Sail Rock was tried and rejected, 17 km out. No written
+  position was found, nor who reported the island, why, or when it was
+  dropped: the only sources are the chart and Wikipedia's list of phantom
+  islands. `span` is therefore open.
+outline_note: >-
+  Traced from Powell's Chart of South Shetland (Laurie, London, 1822), the
+  only depiction found: an engraved coast, blank inside, 158 x 96 px on the
+  Commons image, which is an enlarged fragment. The edge sits on the engraved
+  line, and the parallel that meets it on both sides is stripped. At the
+  chart's own scale it is 11 x 7 km.

@@ -1,0 +1,99 @@
+{
+  "name": "Julius Payer, Originalkarte des Kaiser Franz Josef Landes, map III in Die österreichisch-ungarische Nordpol-Expedition in den Jahren 1872-1874 (Vienna, Alfred Hölder, 1876)",
+  "holding": "Internet Archive dieoesterreichis00paye, leaf 815 (foldout)",
+  "source_url": "https://archive.org/details/dieoesterreichis00paye",
+  "raster_url": "https://archive.org/download/dieoesterreichis00paye/page/leaf815.jpg",
+  "licence": "public domain (published 1876)",
+  "note": "2299x3248. The discoverer's own map. Draws 'Petermann Land', with 'C. Wien' at its north-west end, and 'König Oskar Land' as two open shores: hachured cliffs with a dashed line on the sea side and nothing behind them. Payer's earlier provisional map (Petermanns Mitteilungen 1874, plate 23) gives the same lands solid tinted bodies running off the frame; the open shores are what Payer settled on, and what was seen from Cape Fligely. The Commons copy (Payer_Karte_Franz_Josef_Land_1874.jpg) is the same sheet at 613x821.",
+  "graticule_note": "Mercator, a line every degree, longitudes east of Greenwich as the sheet says. Each line tracked on the engraving and fitted as a quadratic (rms 0.3-0.5 px on 650-1700 points). Read bilinearly inside each one-degree cell, which on a Mercator sheet at 82.5 N errs by at most 0.017 degrees of latitude, about 2 km. Petermann Land's top 8 km or so lies above the 83rd parallel, past the frame, and is extrapolated.",
+  "graticule": {
+    "counted": "east",
+    "hemisphere": "N",
+    "prime_meridian_greenwich": 0,
+    "meridians": {
+      "50": [
+        3.59507e-07,
+        -0.00119655,
+        335.354
+      ],
+      "51": [
+        -6.34548e-07,
+        0.00214079,
+        442.43
+      ],
+      "52": [
+        2.87887e-07,
+        0.00193191,
+        552.488
+      ],
+      "53": [
+        -1.55095e-06,
+        0.0045078,
+        663.104
+      ],
+      "54": [
+        -1.71731e-07,
+        0.00381614,
+        772.282
+      ],
+      "55": [
+        -6.45326e-07,
+        0.00525519,
+        883.295
+      ],
+      "56": [
+        -1.87087e-06,
+        0.00597409,
+        992.999
+      ],
+      "57": [
+        -1.86303e-06,
+        0.00675252,
+        1104.1
+      ],
+      "58": [
+        -4.71979e-08,
+        0.00534985,
+        1213.18
+      ],
+      "59": [
+        -3.46551e-06,
+        0.0117729,
+        1320.7
+      ],
+      "60": [
+        -1.27471e-06,
+        0.009605,
+        1433.15
+      ],
+      "61": [
+        5.00262e-08,
+        0.00796504,
+        1544.81
+      ],
+      "62": [
+        7.44802e-07,
+        0.00771273,
+        1656.19
+      ]
+    },
+    "parallels": {
+      "83": [
+        5.57405e-06,
+        -0.0184624,
+        248.369
+      ],
+      "82": [
+        3.09665e-06,
+        -0.00947171,
+        1098.23
+      ],
+      "81": [
+        -5.55589e-07,
+        0.000938758,
+        1855.65
+      ]
+    }
+  },
+  "landmarks": []
+}

@@ -1,0 +1,37 @@
+name_fr: "Les terres de Petermann et du Roi-Oscar"
+name_en: "Petermann Land and King Oscar Land"
+kind: coast
+ocean: arctique
+coords: [56.59, 82.624]
+span: [1874, 1914]
+coords_confidence: attested
+coords_note: >-
+  Two lands seen by Julius Payer and Eduard Orel from Cape Fligely, the north
+  end of Rudolf Island in Franz Josef Land, in April 1874: "blue
+  mountain-ranges lying in the distant north" (New Lands within the Arctic
+  Circle, 1876). Placed where Payer's own map of the expedition draws them,
+  read off its one-degree graticule (Mercator, east of Greenwich, lines
+  fitted to 0.3-0.5 px): Petermann Land from 60.8 E 82.67 N to 57.4 E
+  83.15 N, King Oscar Land from 53.4 E 82.43 N to 51.1 E 82.0 N. That agrees
+  with the text, which puts Cape Vienna, Petermann Land's west end, beyond
+  the 83rd parallel. The sheet draws Cape Fligely near 82.1 N against a real
+  81.85, so everything on it may stand a quarter of a degree too far north;
+  not corrected. `coords` is the middle of the two shores. One entry because
+  they are one sighting and share an ending. `span` ends with the drift of
+  the St. Anna, 1912-14, through Petermann Land's position; Albanov's party
+  left the ship and walked south by way of King Oscar Land on Nansen's map,
+  and found only ice (after the German Wikipedia's articles on both lands,
+  not checked against Albanov's own account).
+outline_note: >-
+  Two OPEN coasts, from Payer's Originalkarte des Kaiser Franz Josef Landes
+  (map III of his 1876 book): hachured cliffs with a dashed shoreline on the
+  sea side and nothing behind. The sea-side edge is traced, 81 km of
+  Petermann Land and 67 of King Oscar Land, and the land behind it is shaded
+  on hover. Preferred to the provisional map in Petermanns Mitteilungen
+  (1874, plate 23), also from Payer, which fills both lands in as solid
+  bodies running off its frame. Two small departures: the line lies about
+  1 km outside the dashes, because a wide window was needed to bridge a gap in
+  them near 58.4 E; and the last few km past Cape Vienna, where the drawing
+  turns back north-east beyond the sheet's frame, are left off. Cape Sherard
+  Osborn, a third fragment on the same map, is part of Payer's Rudolf Land
+  and is not included.

@@ -1,0 +1,38 @@
+name_fr: "Les îles Colunas"
+name_en: "Colunas Islands"
+kind: island
+ocean: pacifique-nord
+coords: [151.4, 24.7]
+span: [1594, 1880]
+coords_confidence: approximate
+coords_note: >-
+  Three islands east of Japan, "columns" in Portuguese, on the charts from
+  Plancius' world map of 1594 (Dos Colunas and Una Coluna) and in Bowditch's
+  tables until about 1880. Placed where Plancius, the first to chart them,
+  has them: the middle island at 24.7 N, 173.9 east of his prime meridian,
+  read by inverting his stereographic hemisphere (fitted on eleven graticule
+  crossings, median residual 15 px, about 0.3 degrees). Eight
+  real places on the same sheet, from Cape Verde to Cape Finisterre, put that
+  meridian at 21.5 W on average (20.0 to 22.8), hence 152.4 E, anywhere from
+  151.1 to 153.9; the French Wikipedia reads 25 N 150 E. They stand at 151.4,
+  between the two and inside the range: a first estimate by eye, kept because
+  it is the position Étienne approved. Moved December 2026 from 155.17 E 29.20 N, where the Manila galleons'
+  chart captured by Anson in 1743 draws them; the tables of 1762 that Burney
+  attributes to Anson agree with it to a fifth of a degree, and most later
+  charts keep them at 28-30 N, so that is the better supported position. But
+  it left them 80 km from Nakanotorishima, reading as one group of four;
+  here they are about 650 km apart. Étienne's choice, on a side-by-side
+  render. Lütke searched for them in vain in 1827, at the later position.
+  Dahlgren (1916) took them for the real Sofugan, a 100 m pillar of rock, and
+  Torishima: a longitude error rather than an invention. (Dates, Burney,
+  Lütke and Dahlgren after the French Wikipedia's article; not seen.)
+outline_note: >-
+  Traced from Seale's engraving of the galleon chart in Anson's Voyage (1748),
+  the same plate as maria-de-lajara: three separate islands with a drawn
+  coast and a blank interior, 18 x 18, 22 x 20 and 10 x 12 px. Preferred to
+  Plancius 1594, the first map of them, which has three stock hatched islets
+  touching one another under one brush of green. At the sheet's scale of
+  1.81 km/px they are 33 x 32, 40 x 37 and 18 x 23 km. The sheet oversizes
+  its islands, as Lajara's record says; the scale is kept, as it was there.
+  The three keep the arrangement this chart gives them, moved as one group to
+  Plancius' position.

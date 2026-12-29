@@ -361,7 +361,7 @@ earth.
 
 ## Adding an island
 
-Done thirty-six times: `antillia`, `bermeja`, `nakanotorishima`, `frisland`,
+Done thirty-nine times: `antillia`, `bermeja`, `nakanotorishima`, `frisland`,
 `kianida`, `hy-brasil`, `groclant`, `californie`, `coree`, `mayda`,
 `saint-brendan`, `buss`, `juan-de-lisboa`, `dos-romeiros`, `ile-des-demons`,
 `saint-mathieu`, `bacalao`, `los-jardines`, `zanara`, `elizabeth`, `thule`,
@@ -377,8 +377,10 @@ by its offset from Bouvet on it), `masfahan` (one of Idrisi's Eternal
 Isles, from Miller's 1928 reconstruction, the first from Arabic
 cartography), `isla-grande` (Delisle 1703, read north along his leaning
 meridian, at Cook's 1777 position), `willoughby-et-matsyn` (Mercator 1595, two islands
-in one entry, placed between its real capes), and `terre-de-davis`,
-`crocker-land` and `bradley-land` as open coasts. `bacalao`, `los-jardines` and `zanara` were done
+in one entry, placed between its real capes), `middle-island` (Powell 1822,
+fitted on the real South Shetlands round it), `colunas` (three islands, from
+the galleon chart in Anson 1748, at Plancius' position of 1594), and `terre-de-davis`, `crocker-land`,
+`bradley-land` and `petermann-et-roi-oscar` as open coasts. `bacalao`, `los-jardines` and `zanara` were done
 in October 2026 in a run Étienne asked to go "without my input": every source
 and placement choice in them is Claude's, and their notes say so.
 Read this before the next — it is written so Étienne does not have to explain the
@@ -834,6 +836,31 @@ python3 scripts/trace_coast.py bradley-land --chart balch-1912 \
     --image ~/scratch/charts/crocker/balch-1912.jpg \
     --radial "795,1917,15,52,-95,115;765,2052,25,75,-95,118" \
     --blank-box 700,1850,790,1890 --threshold 130 --rule-width 6.5 --tolerance 1.5
+
+# Petermann and King Oscar Land — Payer's own map, two open shores in one run:
+# --edge keeps the sea side of both, a wide thin window bridges the dashes
+# (the line then lies ~1 km outside them), the lettering is painted out
+python3 scripts/trace_coast.py petermann-et-roi-oscar --chart payer-1876 \
+    --image ~/scratch/charts/payer/leaf815.jpg \
+    --bbox 400,165,1600,1092 --land 900,-400 --edge 1000,800 --parts 2 \
+    --window 25 --density 0.06 --tolerance 2.5 \
+    --blank-box "400,165,1140,238;1140,203,1152,222;1190,200,1600,238;1050,238,1142,262;1317,328,1580,364;720,262,1150,1092;720,600,1600,1092;400,900,577,945"
+
+# Middle Island — an engraved coast on Powell 1822, georeferenced on eleven
+# real places of the South Shetlands (RMS 6 km); --strip takes off the parallel
+python3 scripts/trace_outline.py middle-island --chart powell-1822 \
+    --image ~/scratch/charts/candidates/powell-1822.png \
+    --mode dark --threshold 120 --strip 4 --closing 3 --tolerance 1.5 \
+    --bbox 1940,1155,2150,1285
+
+# Colunas — three islets on Lajara's plate, moved as a group to where Plancius
+# 1594 has them; the plate's own scales give --centre=154.72,29.85. A bbox
+# that touches an islet drops it silently: count the parts printed
+python3 scripts/trace_outline.py colunas --chart anson-1748 \
+    --image ~/scratch/charts/lajara-anson-1748-rmg.png \
+    --mode dark --threshold 120 --upsample 4 --closing 2 \
+    --satellites 300,100000 --tolerance 2 --bbox 1800,670,1870,780 \
+    --blank-box 1858,710,1870,745 --height-km 31.7 --centre=150.96,25.36
 
 npm run geo    # rebuild geometry AND copy it to public/ — both, always
 node scripts/check_overlap.mjs groclant   # and check it is not sitting on land
@@ -1351,14 +1378,14 @@ Two things went wrong during the move, both worth not repeating:
 
 ### The atlas
 
-- 47 islands with coordinates; 14 attested, 27 approximate, 6 conjectural
-- 36 outlines from depictions (three of them open coasts, one of four
+- 51 islands with coordinates; 16 attested, 29 approximate, 6 conjectural
+- 39 outlines from depictions (four of them open coasts, one of four
   islands, and `ile-de-sable` lifted from a digital coastline rather than
   traced), 7 shapes built from
   reports (`dougherty`, `emerald`, `nimrod`, `tuanaki`, `saxemberg`,
   `terre-de-sannikov` as an open coast, and
-  `rupes-nigra` from Mercator's text — see *Islands nobody drew*), 3 reefs (`jacquet` among them), and `aurora` as three
-  blobs at attested positions; 33 chart records in `scripts/charts/`
+  `rupes-nigra` from Mercator's text — see *Islands nobody drew*), 4 reefs (`jacquet` and `podesta` among them), and `aurora` as three
+  blobs at attested positions; 35 chart records in `scripts/charts/`
 - `californie` and `coree` replace the basemap rather than drawing over it
 - **31 of 35 written in French** — all 28 blog posts imported verbatim,
   47,269 words, with the 36 map plates from the posts in `public/iles/`
@@ -1434,7 +1461,13 @@ Two things went wrong during the move, both worth not repeating:
   220 km long at 0.83 of the sheet's scale, which spaces the real capes that
   much too far apart, in the Barents Sea between its real capes; the south tip
   comes within 45 km of where Willoughby's own bearing and distance end; no
-  story). Bouvet was not
+  story), `petermann-et-roi-oscar` (Payer's own map of 1876, two open shores of
+  81 and 67 km north of Franz Josef Land, in one entry; no story),
+  `middle-island` (Powell 1822, 11 x 7 km in the Bransfield Strait; nothing
+  found on who saw it or when it was dropped; no story) and `colunas` (three
+  islands of 18 to 40 km east of Japan, from the galleon chart Anson
+  captured, the plate Lajara came from, but at Plancius' 1594 position, since
+  the galleon chart's own is 80 km from Nakanotorishima; no story). Bouvet was not
   on the globe at all, Natural Earth 50m having no polygon for it, so it is
   added from land-10m by `build_basemap.mjs` (see Traps)
 - **Île des Démons is placed by its story, not its charts.** The charts put it
@@ -1485,14 +1518,15 @@ Two things went wrong during the move, both worth not repeating:
    checked November 2026 on six posts), so a one-off re-import would need
    only a new fetch that takes the post body out of
    `/archive/cartographier/{slug}/` — title and date come from the page too.
-2. **Trace real outlines** — see *Adding an island*. Thirty-six done:
+2. **Trace real outlines** — see *Adding an island*. Thirty-nine done:
    `antillia`, `bermeja`, `nakanotorishima`, `frisland`, `kianida`,
    `hy-brasil`, `groclant`, `californie`, `coree`, `mayda`, `saint-brendan`,
    `buss`, `juan-de-lisboa`, `dos-romeiros`, `ile-des-demons`,
    `saint-mathieu`, `bacalao`, `los-jardines`, `zanara`, `elizabeth`, `thule`,
    `ile-aux-vaches`, `terre-de-davis`, `crocker-land`, `bradley-land`,
    `maria-de-lajara`, `phelipeaux-et-pontchartrain`, `satanazes`, `royllo`,
-   `iles-de-la-compagnie-royale`, `ile-de-sable`, `pepys`, `thompson`, `masfahan`, `isla-grande`, `willoughby-et-matsyn`. The rest are built from their reports or drawn as
+   `iles-de-la-compagnie-royale`, `ile-de-sable`, `pepys`, `thompson`, `masfahan`, `isla-grande`, `willoughby-et-matsyn`,
+   `petermann-et-roi-oscar`, `middle-island`, `colunas`. The rest are built from their reports or drawn as
    reefs (November 2026), so no default blob is left; a new island starts as
    one. An island nobody agreed on the shape of should still look vague in
    its coastline, which a described shape invents and says so.
@@ -1544,10 +1578,15 @@ Two things went wrong during the move, both worth not repeating:
    coast built from Toll's 1886 sighting, 200 km north of Kotelny),
    ~~Isla Grande~~ (done November 2026, from Delisle 1703 at Cook's
    position, both by Étienne's choice); **probably** —
-   Middle Island (Powell 1822), Colunas, ~~Willoughby's Land and Matsyn~~ (done
+   ~~Middle Island~~ and ~~Colunas~~ (done December 2026, from Powell 1822 and
+   Anson 1748; both added at Étienne's word against a recommendation to skip
+   them for want of a story), ~~Willoughby's Land and Matsyn~~ (done
    December 2026, one entry, from Mercator 1595);
-   **not sure** — Candyn, Récif Schjetman, Sarah Ann, Podesta and Yosemite
-   Rock, Petermannland, Victoria (Pacific); **maybe**, for the story they
+   **not sure** — Candyn, Récif Schjetman, Sarah Ann, ~~Podesta~~ (done
+   December 2026, as a reef; its neighbour Yosemite Rock, seen in 1903 and
+   sought in vain in 1904 and 1909, could go in its story),
+   ~~Petermannland~~ (done December 2026, with King Oscar Land, from Payer's
+   own map), Victoria (Pacific); **maybe**, for the story they
    would carry — Taprobane, and Wak-Wak (from the *Thousand and One
    Nights*), which was looked at in November 2026 and **skipped** in favour
    of ~~Masfahan~~ (done November 2026: one of Idrisi's Eternal Isles, drawn

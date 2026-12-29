@@ -1,0 +1,24 @@
+name_fr: "L’île Podesta"
+name_en: "Podesta Island"
+kind: reef
+ocean: pacifique-sud
+coords: [-89.133, -32.233]
+span: [1879, 1935]
+coords_confidence: attested
+coords_note: >-
+  32 14 S 89 08 W, some 1,600 km west of Chile, as reported in 1879 by the
+  captain of the Italian ship Barone Podestà: a small oval island seen from
+  about six miles, 40 feet high and two thirds of a nautical mile round, with
+  a reef running two miles off its south-west side (Stommel, Lost Islands,
+  pp. 103-104, and the US pilot books, both as cited by Wikipedia; neither
+  seen, nor the original report). The captain's name is given as Pinocchio,
+  in English and Spanish, or Finnochió, in German. Spanish Wikipedia relays a
+  claim that the occultist Hereward Carrington invented the island, but cites
+  a US pilot of 1920 for the description, well before his 1947 collection.
+  The Chilean navy's Esmeralda searched for it in 1957. `span` ends in 1935,
+  when it is said to have left the US charts; a 1975 aviation chart still
+  marked it "existence doubtful".
+outline_note: >-
+  No depiction with a coastline was found. About 400 m across by the report,
+  it is drawn as a reef, like Jacquet: a rock cluster some 60 km wide standing
+  in for something too small to see.

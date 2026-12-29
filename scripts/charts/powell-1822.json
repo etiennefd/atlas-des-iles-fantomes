@@ -1,0 +1,86 @@
+{
+ "name": "George Powell, Chart of South Shetland, including Coronation Island, &c. (London, R. H. Laurie, 1822)",
+ "holding": "fragment reproduced in L. Ivanov, Antarctic: Nature, History, Utilization, Geographic Names and Bulgarian Participation; on Wikimedia Commons",
+ "source_url": "https://commons.wikimedia.org/wiki/File:Powell-Chart-1822.png",
+ "licence": "public domain (the chart is from 1822)",
+ "note": "2357x1569, the south-west half of the sheet, an enlarged JPEG. Draws 'Middle Island' in the strait south of the South Shetlands as an engraved coast 158 x 96 px, blank inside, the parallel broken where it meets it.",
+ "landmarks": [
+  {
+   "name": "Deception Island",
+   "x": 1020,
+   "y": 1300,
+   "lon": -60.632,
+   "lat": -62.954
+  },
+  {
+   "name": "Snow Island",
+   "x": 360,
+   "y": 1195,
+   "lon": -61.393,
+   "lat": -62.771
+  },
+  {
+   "name": "Cape Shirreff",
+   "x": 880,
+   "y": 465,
+   "lon": -60.8,
+   "lat": -62.455
+  },
+  {
+   "name": "Renier Point (Livingston's east tip)",
+   "x": 1478,
+   "y": 730,
+   "lon": -59.802,
+   "lat": -62.612
+  },
+  {
+   "name": "Barnard Point (Livingston's south tip)",
+   "x": 1265,
+   "y": 998,
+   "lon": -60.292,
+   "lat": -62.757
+  },
+  {
+   "name": "Devils Point (Livingston's south-west tip)",
+   "x": 615,
+   "y": 1055,
+   "lon": -61.185,
+   "lat": -62.667
+  },
+  {
+   "name": "Rugged Island",
+   "x": 480,
+   "y": 920,
+   "lon": -61.25,
+   "lat": -62.63
+  },
+  {
+   "name": "Start Point",
+   "x": 525,
+   "y": 745,
+   "lon": -61.195,
+   "lat": -62.593
+  },
+  {
+   "name": "Greenwich Island",
+   "x": 1610,
+   "y": 590,
+   "lon": -59.77,
+   "lat": -62.492
+  },
+  {
+   "name": "Robert Island",
+   "x": 1840,
+   "y": 440,
+   "lon": -59.507,
+   "lat": -62.398
+  },
+  {
+   "name": "Nelson Island",
+   "x": 2090,
+   "y": 280,
+   "lon": -59.029,
+   "lat": -62.293
+  }
+ ]
+}
