@@ -889,6 +889,10 @@ table mountains, from which a low foreland extended towards the east",
 200 km due north): 14 km of mountains by his 4 degrees of arc, a 20 km
 foreland invented, 35 km of south shore — `describe_island.py` writes a
 `coast` spec as a LineString with the land on its right, like a traced one.
+And `victoria`, from William Marsters II's memory of the 1880s ("not an atoll,
+but an island of volcanic origin", inside "a barrier reef enclosing a narrow
+lagoon", with a boat passage): the one spec with both `atoll` and `parts`, a
+reef ring round an island, at Tuanaki's 60 km, no size being reported.
 Étienne, November 2026, chose "sized, groups as groups" over
 sized blobs; the older line below, that an island nobody agreed on should
 look vague, still holds for its *coastline*, which is invented here and says
@@ -1378,13 +1382,14 @@ Two things went wrong during the move, both worth not repeating:
 
 ### The atlas
 
-- 51 islands with coordinates; 16 attested, 29 approximate, 6 conjectural
+- 54 islands with coordinates; 19 attested, 29 approximate, 6 conjectural
 - 39 outlines from depictions (four of them open coasts, one of four
   islands, and `ile-de-sable` lifted from a digital coastline rather than
-  traced), 7 shapes built from
+  traced), 8 shapes built from
   reports (`dougherty`, `emerald`, `nimrod`, `tuanaki`, `saxemberg`,
+  `victoria`,
   `terre-de-sannikov` as an open coast, and
-  `rupes-nigra` from Mercator's text — see *Islands nobody drew*), 4 reefs (`jacquet` and `podesta` among them), and `aurora` as three
+  `rupes-nigra` from Mercator's text — see *Islands nobody drew*), 6 reefs (`jacquet`, `podesta`, `sarah-ann` and `schjetman` among them), and `aurora` as three
   blobs at attested positions; 35 chart records in `scripts/charts/`
 - `californie` and `coree` replace the basemap rather than drawing over it
 - **31 of 35 written in French** — all 28 blog posts imported verbatim,
@@ -1582,12 +1587,14 @@ Two things went wrong during the move, both worth not repeating:
    Anson 1748; both added at Étienne's word against a recommendation to skip
    them for want of a story), ~~Willoughby's Land and Matsyn~~ (done
    December 2026, one entry, from Mercator 1595);
-   **not sure** — Candyn, Récif Schjetman, Sarah Ann, ~~Podesta~~ (done
+   **not sure** — ~~Récif Schjetman~~ and
+   ~~Sarah Ann~~ (done December 2026, as reefs), ~~Podesta~~ (done
    December 2026, as a reef; its neighbour Yosemite Rock, seen in 1903 and
    sought in vain in 1904 and 1909, could go in its story),
    ~~Petermannland~~ (done December 2026, with King Oscar Land, from Payer's
-   own map), Victoria (Pacific); **maybe**, for the story they
-   would carry — Taprobane, and Wak-Wak (from the *Thousand and One
+   own map), ~~Victoria~~ (Pacific; done December 2026, built from
+   Marsters' account at the US pilot's charted position); **maybe**, for the
+   story they would carry — Wak-Wak (from the *Thousand and One
    Nights*), which was looked at in November 2026 and **skipped** in favour
    of ~~Masfahan~~ (done November 2026: one of Idrisi's Eternal Isles, drawn
    and named on his map, with Dhu'l-Qarnayn's red statue warning there is
@@ -1603,7 +1610,10 @@ Two things went wrong during the move, both worth not repeating:
    rather than an island.
    He gives a premium to an island with a legend or an inventor behind it
    over the 19th-century captain's speck. **No** to Gillis Land, almost
-   certainly Kvitøya, and to Jave la Grande. Wikipedia's list has grown since his note; the
+   certainly Kvitøya, to Jave la Grande, and to Candyn and Taprobane
+   (December 2026). **The list is finished**: with Victoria, Sarah Ann and
+   Schjetman, Étienne called the set complete ("and then we're done"), so
+   don't propose more unasked. Wikipedia's list has grown since his note; the
    entries not on it were compared in November 2026.
 4. Verify the conjectural coordinates against Étienne's own research.
 5. Story-page inset map (same component, zoomed to one island).

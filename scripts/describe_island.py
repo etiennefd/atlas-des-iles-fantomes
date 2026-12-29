@@ -9,7 +9,7 @@ least has the size and the build its reporter described instead of a 250 km
 blob. Everything past those few facts is invented, and each outline file
 says which is which.
 
-    python3 scripts/describe_island.py dougherty emerald nimrod tuanaki rupes-nigra saxemberg terre-de-sannikov
+    python3 scripts/describe_island.py dougherty emerald nimrod tuanaki rupes-nigra saxemberg terre-de-sannikov victoria
     npm run geo
 
 Writes src/data/outlines/{id}.geojson, which build_geojson.py then prefers
@@ -146,6 +146,24 @@ SPECS = {
         ),
         "parts": [dict(at=(0, 0), length=46.7, width=46.7, bearing=0,
                        head=0.0, wobble=0.08, seed="rupes-nigra")],
+    },
+    "victoria": {
+        "traced_from": "William Marsters II's account of the 1880s, printed in 1964: no drawing exists",
+        "source_url": "http://nla.gov.au/nla.obj-325241565",
+        "scale_source": (
+            "W. H. Percival, Pacific Islands Monthly, August 1964 (read in a "
+            "reprint), after Marsters: 'It was not an atoll, but an island of "
+            "volcanic origin', well wooded, with a natural boat passage and 'a "
+            "barrier reef enclosing a narrow lagoon, similar to some islands in "
+            "the Lower Cook group'. So a reef ring with a passage and one island "
+            "filling most of it. No size is reported: 60 km across is Tuanaki's "
+            "stand-in size, for the same reason, so that ring and island read at "
+            "full zoom. The side the passage is on is invented too"
+        ),
+        "atoll": dict(diameter=60.0, aspect=0.84, bearing=70, rim=0.055,
+                      islets=[], gap=(200, 24), wobble=0.04, seed="victoria"),
+        "parts": [dict(at=(0, 0), length=36.0, width=29.0, bearing=70,
+                       head=0.12, wobble=0.09, seed="victoria-land")],
     },
 }
 
@@ -299,7 +317,8 @@ def build(iid):
     lon, lat = coords_of(iid)
     if "coast" in s:
         return build_coast(iid, s, lon, lat)
-    rings = [atoll(s["atoll"])] if "atoll" in s else [islet(p) for p in s["parts"]]
+    # both: a high island inside its barrier reef
+    rings = ([atoll(s["atoll"])] if "atoll" in s else []) + [islet(p) for p in s.get("parts", [])]
     polys = [to_lonlat(r, lon, lat) for r in rings]
     geom = ({"type": "Polygon", "coordinates": polys[0]} if len(polys) == 1
             else {"type": "MultiPolygon", "coordinates": polys})

@@ -1,0 +1,28 @@
+name_fr: "L’île Victoria"
+name_en: "Victoria Island"
+kind: island
+ocean: pacifique-sud
+coords: [-160.7, -6.75]
+span: [1860, 1932]
+coords_confidence: attested
+coords_note: >-
+  6 45 S 160 42 W, where the charts placed it, "the existence of which is very
+  doubtful ... No record of the original report of its discovery can be found"
+  (US Hydrographic Office, Pacific Islands Pilot, vol. II, 1916, p. 435, read
+  on the scan). The Meyers Blitz-Lexikon map of 1932 has it at 6.7 S 160.8 W,
+  measured on its graticule. Maps scattered it further: 6.4 S 159.75 W (Migeon
+  1860), 3.5 S 160.5 W (Taylor 1891), 8 S 168.5 W (Harven 1883), all as read by
+  the French Wikipedia. Some 390 km north-west of Penrhyn, and William Marsters
+  II of Palmerston said it lay north of there: as a young sailor in the 1880s he
+  helped land a man named Levy and a gang of labourers from Suva to plant
+  coconuts, with three or four months' food; the firm failed and no ship called
+  for eighteen (W. H. Percival, Pacific Islands Monthly, August 1964). Captain
+  Andy Thomson of the Tagua looked for it in 1921, and Robert Dean Frisbie in
+  1923. `span` is the first and last map listed by the French Wikipedia.
+outline_note: >-
+  No depiction exists; maps give a name and a dot. The shape is BUILT FROM
+  MARSTERS' ACCOUNT by scripts/describe_island.py: not an atoll but a volcanic
+  island, wooded, inside a barrier reef with a narrow lagoon and a natural boat
+  passage. No size is reported: 60 km across is the stand-in size Étienne chose
+  for Tuanaki, so that it reads at full zoom. The coastline, and the side the
+  passage is on, are invented.

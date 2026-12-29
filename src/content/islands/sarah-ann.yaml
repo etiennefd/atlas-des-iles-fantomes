@@ -1,0 +1,23 @@
+name_fr: "L’île Sarah Ann"
+name_en: "Sarah Ann Island"
+kind: reef
+ocean: pacifique-nord
+coords: [-154.367, 4.0]
+span: [1836, 1937]
+coords_confidence: attested
+coords_note: >-
+  4 00 N 154 22 W, as William W. Taylor listed "Sarah Anne" in his guano claim
+  of 12 February 1859. On J. W. Norie's chart of the Pacific in 1836, said to be
+  the first to have it (Henry Patton, mapmyths.com, 2024; chart not seen). Most
+  likely Malden Island with north for south: the whaler Alexander's log puts an
+  island seen by the ship Sarah Ann of London at 3 58 S 154 30 W in 1825. Still,
+  the captain's wife and ten-year-old daughter aboard the whaler Alice Frazier
+  both logged seeing it in December 1854 (Mariners' Museum, 2013). It lay on the
+  path of the total eclipse of 8 June 1937; astronomers raised the alarm in
+  1932, the US Pacific Fleet searched in vain, and the eclipse was watched from
+  Canton Island. `span` ends with that search. (Everything here from secondary
+  sources.)
+outline_note: >-
+  No depiction with a coastline was found, and no report gives a size. It is
+  drawn as a reef, like Podesta: a rock cluster some 60 km wide standing in for
+  something too small to see.

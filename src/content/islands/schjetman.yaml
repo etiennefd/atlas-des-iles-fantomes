@@ -1,0 +1,20 @@
+name_fr: "Le récif Schjetman"
+name_en: "Schjetman Reef"
+kind: reef
+ocean: pacifique-nord
+coords: [-178.967, 16.133]
+span: [1868, 1934]
+coords_confidence: attested
+coords_note: >-
+  16 08 N 178 58 W, as reported in 1868 by the Norwegian captain Ole Andreas
+  Schjetnan, whose name the maps misspelled (via Wikipedia; the report itself
+  not seen). The Meyers Blitz-Lexikon map of 1932 marks "Schjetman-Riff" with a
+  cross at 16.1 N 179.1 W, measured on its graticule; the National Geographic's
+  map of 1921 has it too. Perhaps Johnston Atoll with the longitude misread, as
+  the latitudes are close. Searched for by the USS Alert in 1880, the Milwaukee
+  in 1923, and the Whippoorwill and Tanager in 1924, and by two Norwegians on
+  the yacht Havaiki in 2006. `span` ends with a Rand McNally atlas of 1934.
+outline_note: >-
+  Reported as 1.5 by 0.5 nautical miles, longer north to south. Too small to
+  see on the globe, so it is drawn as a reef: a rock cluster some 60 km wide.
+  The maps give a cross or a dot, never a shape.
